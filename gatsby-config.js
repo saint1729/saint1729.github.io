@@ -79,6 +79,7 @@ What I care about most is the unglamorous part: making production ML measurably 
         name: 'Cramster.com | Senior Software Engineer',
         tenure: 'July 2010 - May 2013',
         description: '',
+        link: 'https://www.chegg.com/',
       },
     ],
     // Optional: List your skills, they must have `name` and `description`.
