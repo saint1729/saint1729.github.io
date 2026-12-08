@@ -64,7 +64,7 @@ What I care about most is the unglamorous part: making production ML measurably 
         link: 'https://www.hitachivantara.com/en-us/products/data-management-analytics/lumada-data-catalog.html',
       },
       {
-        name: 'Oracle | Senior Member of Technical Staff',
+        name: 'Oracle | Principal Member of Technical Staff',
         tenure: 'August 2015 - November 2018',
         description: '',
         link: 'https://www.oracle.com/erp/project-portfolio-management-cloud/',
