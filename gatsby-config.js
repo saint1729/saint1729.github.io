@@ -17,7 +17,7 @@ module.exports = {
     // Optional: Instagram account URL (username: saint1729)
     instagram: `https://www.instagram.com/saint1729/`,
     // Content of the About Me section
-    about: `I build and lead teams that take machine learning from research notebooks to systems serving real traffic. 13 years in, my work spans distributed systems, machine learning, and generative AI — most recently at AWS Bedrock, where I lead engineering for LLM and agent evaluation.
+    about: `I build and lead teams that take machine learning from research notebooks to systems serving real traffic. 16 years in, my work spans distributed systems, machine learning, and generative AI — most recently at AWS Bedrock, where I lead engineering for LLM and agent evaluation.
 
 My toolkit is equal parts applied research and distributed systems: a B.Tech (Hons.) from IIT Kharagpur, an M.S. in Applied Mathematics from Northeastern, and a stubborn interest in why models behave the way they do. I work across LLM/agent evaluation, model serving, NLP, computer vision, and distributed computing — in PyTorch, TensorFlow, LangChain, CrewAI, and Google ADK — and co-authored DoPAMine, a research paper on domain-specific pre-training.
 
@@ -58,8 +58,8 @@ What I care about most is the unglamorous part: making production ML measurably 
         link: 'https://aws.amazon.com/',
       },
       {
-        name: 'Hitachi Vantara | Engineering Manager, Machine Learning',
-        tenure: 'December 2018 - August 2020',
+        name: 'Hitachi Vantara | Senior Engineering Manager, Machine Learning',
+        tenure: 'December 2018 - July 2022',
         description: '',
         link: 'https://www.hitachivantara.com/en-us/products/data-management-analytics/lumada-data-catalog.html',
       },
@@ -74,6 +74,12 @@ What I care about most is the unglamorous part: making production ML measurably 
         tenure: 'May 2013 - August 2015',
         description: '',
         link: 'https://www.altair.com/hyperworks/',
+      },
+      {
+        name: 'Cramster.com | Senior Software Engineer',
+        tenure: 'July 2010 - May 2013',
+        description: '',
+        link: 'https://www.chegg.com/',
       },
     ],
     // Optional: List your skills, they must have `name` and `description`.
